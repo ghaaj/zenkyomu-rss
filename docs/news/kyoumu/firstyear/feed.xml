@@ -2,29 +2,11 @@
 <rss version="2.0">
     <channel>
         <title>教務課からのお知らせ（1年生） - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/firstyear/index.html#%22b66c-66176e17d9187%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/firstyear/index.html#%22b728-66176f37cabaa%22</link>
         <description></description>
-        <lastBuildDate>Mon, 30 Nov 2026 04:31:29 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 04:41:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
-        <item>
-            <title><![CDATA[【情報学環より】全学体験ゼミナール「Design for Speculative Futures ― 未来を構想するデザイン」]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1130131551.html</link>
-            <guid isPermaLink="false">1795964400000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1130131551.html</guid>
-            <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[社会の仕組みや日常の習慣を見つめ直し、今とは異なる未来のあり方を考えるゼミです。
-授業では、各自が関心のあるテーマを選び、私たちが当たり前だと思っていることや、
-社会の中にある価値観・仕組みを問い直します。そこから別の可能性を想像し、それが実現したら
-暮らしや社会がどう変わるかを考えます。スケッチや簡単な試作を通して、その考えを共有します。
-
-担当はUTokyo College of Design 企画調整室の水野大二郎教授とDana Karwas准教授です。
-デザインの経験は問いません。授業は英語で行い、一部、日本語で補足します。
-
-初回授業は12月3日（木）13:00からです。履修を検討中…]]></description>
-            <category>授業</category>
-            <category>1年生</category>
-            <category>2年生</category>
-        </item>
         <item>
             <title><![CDATA[【窓口】2026年12月（年末年始含む）の窓口業務時間]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/officehour202612.pdf</link>
@@ -1058,6 +1040,27 @@ PDFファイルをご確認の上、受講者の選抜に応募してくださ�
             <category>PDF</category>
             <category>重要</category>
             <category>NEW</category>
+        </item>
+        <item>
+            <title><![CDATA[【2026A】「基礎実験」グループ分け抽選結果について（理科一類）]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/2026A_kisojikken_NS1group.pdf</link>
+            <guid isPermaLink="false">1787151600000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/2026A_kisojikken_NS1group.pdf</guid>
+            <pubDate>Wed, 19 Aug 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[2026 年 8 月 20 日
+１年次理科一類生 各位
+教養学部等教務課前期課程チーム
+基礎実験グループ分け抽選結果について（理科一類生）
+標記の件について、抽選結果を UTAS にて公開しました。トップ画面＞履修＞
+履修登録（前期課程）＞抽選対象科目確認から、表示年度・学期を「2026 年度
+A1」に切り替えて抽選結果を確認してください。「当選」と表示されているグル
+ープが割当先となります。今回決定したグループは変更できません。
+過年度にグループが決定している場合、基本的には前述の UTAS「抽選対象科
+目確認」画面にて、以前決定したグループが「当選」と表示されています。ただ
+し、一部の学生…]]></description>
+            <category>履修</category>
+            <category>1年生</category>
+            <category>PDF</category>
+            <category>重要</category>
         </item>
     </channel>
 </rss>

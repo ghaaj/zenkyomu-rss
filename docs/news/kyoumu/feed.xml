@@ -2,29 +2,11 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生）教務課からのお知らせ - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b630-66176e12d2f58%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b6e8-66176f32ae238%22</link>
         <description></description>
-        <lastBuildDate>Mon, 30 Nov 2026 04:31:29 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 04:41:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
-        <item>
-            <title><![CDATA[【情報学環より】全学体験ゼミナール「Design for Speculative Futures ― 未来を構想するデザイン」]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1130131551.html</link>
-            <guid isPermaLink="false">1795964400000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1130131551.html</guid>
-            <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[社会の仕組みや日常の習慣を見つめ直し、今とは異なる未来のあり方を考えるゼミです。
-授業では、各自が関心のあるテーマを選び、私たちが当たり前だと思っていることや、
-社会の中にある価値観・仕組みを問い直します。そこから別の可能性を想像し、それが実現したら
-暮らしや社会がどう変わるかを考えます。スケッチや簡単な試作を通して、その考えを共有します。
-
-担当はUTokyo College of Design 企画調整室の水野大二郎教授とDana Karwas准教授です。
-デザインの経験は問いません。授業は英語で行い、一部、日本語で補足します。
-
-初回授業は12月3日（木）13:00からです。履修を検討中…]]></description>
-            <category>授業</category>
-            <category>1年生</category>
-            <category>2年生</category>
-        </item>
         <item>
             <title><![CDATA[【窓口】2026年12月（年末年始含む）の窓口業務時間]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/officehour202612.pdf</link>
@@ -1080,6 +1062,25 @@ UTASの「成績・定期試験」→「成績（前期課程）」→「成績�
             <category>1年生</category>
             <category>2年生</category>
             <category>PDF</category>
+        </item>
+        <item>
+            <title><![CDATA[【進学選択】2027年度進学選択 第三段階進学内定者発表について]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/daisan_naitei_20260916.pdf</link>
+            <guid isPermaLink="false">1789484400000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/daisan_naitei_20260916.pdf</guid>
+            <pubDate>Tue, 15 Sep 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[前期課程２年生 各位
+（第一段階・第二段階内定者を除く）
+[重要]２０２７年度進学選択（２０２６年実施）
+第三段階 進学内定者発表 について
+◆ 第三段階 進学内定者の発表について
+第三段階進学内定者の発表は、９月２５日（金）１０：００より行います。
+UTAS の「志望内容確認」画面から、内定/未内定を確認できます（内定した場合
+は内定先の学科・コースが緑色で表示されます）。
+２０２６年９月１６日 教養学部前期課程]]></description>
+            <category>進学</category>
+            <category>2年生</category>
+            <category>PDF</category>
+            <category>重要</category>
         </item>
     </channel>
 </rss>
