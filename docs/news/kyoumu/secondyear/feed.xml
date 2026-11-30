@@ -2,11 +2,29 @@
 <rss version="2.0">
     <channel>
         <title>教務課からのお知らせ（2年生）- 前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/index.html#%22b533-661393ead3c58%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/index.html#%22b478-66176e1d4d957%22</link>
         <description></description>
-        <lastBuildDate>Fri, 27 Nov 2026 03:01:35 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 04:31:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【情報学環より】全学体験ゼミナール「Design for Speculative Futures ― 未来を構想するデザイン」]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1130131551.html</link>
+            <guid isPermaLink="false">1795964400000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1130131551.html</guid>
+            <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[社会の仕組みや日常の習慣を見つめ直し、今とは異なる未来のあり方を考えるゼミです。
+授業では、各自が関心のあるテーマを選び、私たちが当たり前だと思っていることや、
+社会の中にある価値観・仕組みを問い直します。そこから別の可能性を想像し、それが実現したら
+暮らしや社会がどう変わるかを考えます。スケッチや簡単な試作を通して、その考えを共有します。
+
+担当はUTokyo College of Design 企画調整室の水野大二郎教授とDana Karwas准教授です。
+デザインの経験は問いません。授業は英語で行い、一部、日本語で補足します。
+
+初回授業は12月3日（木）13:00からです。履修を検討中…]]></description>
+            <category>授業</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【窓口】2026年12月（年末年始含む）の窓口業務時間]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/officehour202612.pdf</link>
@@ -1077,31 +1095,6 @@ PEAK合計
             <category>1年生</category>
             <category>2年生</category>
             <category>PDF</category>
-        </item>
-        <item>
-            <title><![CDATA[【重要】2026年度Ａセメスター（A1・A2ターム）履修登録についてのお知らせ]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/2026A_rishuu_flyer.pdf</link>
-            <guid isPermaLink="false">1789311600000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/2026A_rishuu_flyer.pdf</guid>
-            <pubDate>Sun, 13 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[１・2 年生 各位
-２０２6 年 A セメスター（A1・A2 ターム）
-履修登録について
-履修登録について
-前期課程ホームページおよび UTAS 掲示板に「履修登録についてのお知ら
-せ」を掲載しました。各自ダウンロードし、『履修の手引き』を参照した上で、所
-定の期日および時刻までに履修登録に必要な手続きを行ってください。期間
-外の履修登録は受け付けられませんので注意してください。
-＜注意事項＞
-「履修登録についてのお知らせ」は必ず自身の該当する年次のお知らせを参
-照してください。２年生と１年生では履修登録期間が異なるので注意してくだ
-さい。
-※降年生の各種手続は１年生対象のお知らせを参照してください。
-]]></description>
-            <category>履修</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <category>PDF</category>
-            <category>重要</category>
         </item>
     </channel>
 </rss>

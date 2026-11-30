@@ -2,11 +2,27 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生）その他のお知らせ - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/index.html#%22a87e-6613b008863f9%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/index.html#%22a7fe-66176dc25d3e8%22</link>
         <description></description>
-        <lastBuildDate>Fri, 27 Nov 2026 05:11:18 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 04:31:28 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【UTokyo College of Design 企画調整室より】全学体験ゼミナール「Design for Speculative Futures ― 未来を構想するデザイン」のご案内]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1130133000.html</link>
+            <guid isPermaLink="false">1795964400000+https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1130133000.html</guid>
+            <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[全学体験ゼミナール「Design for Speculative Futures ― 未来を構想するデザイン」
+
+社会の仕組みや日常の習慣を見つめ直し、今とは異なる未来のあり方を考えるゼミです。
+授業では、各自が関心のあるテーマを選び、私たちが当たり前だと思っていることや、社会の中にある価値観・仕組みを問い直します。
+そこから別の可能性を想像し、それが実現したら暮らしや社会がどう変わるかを考えます。スケッチや簡単な試作を通して、その考えを共有します。
+担当はUTokyo College of Design 企画調整室の水野大二郎教授とDana Karwas准教授です。
+デザインの経験は問いません。]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【KOMEX国際連携部門より】＜学内限定・要申込＞全学自由研究ゼミナール『文化遺産のポリティクス』授業内特別講義　「原爆と朝鮮戦争を生き抜いた」友田典弘さん（12/17・駒場）]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1127134250.html</link>
@@ -802,19 +818,6 @@ https://bit.ly/4btNWS6
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【本部学生支援課学生生活チームより】＜Open Dialogue＞総長から学生のみなさんへ ― 東京大学の諸課題への対応と今後の取組について ―]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/0715133236.html</link>
-            <guid isPermaLink="false">1784041200000+https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/0715133236.html</guid>
-            <pubDate>Tue, 14 Jul 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[学生各位
-
-医学系研究科および医学部附属病院で発生した事案を受けたガバナンス改革、教育・学修環境の改善、学生総長補佐制度の検討状況、五月祭に関する検証の状況について、藤井輝夫総長から学生のみなさんへ説明しますのでぜひご覧ください。 本日の動画を通してご説明した事項について、みなさんからも改善や要望のアイデアをいただければと思いますので、率直なご意見をお寄せください。 アイデア入力フォーム及び各事項に関する動画のURLについては、UTAS掲示板にてご確認ください。]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <category>重要</category>
         </item>
     </channel>
 </rss>
