@@ -2,11 +2,22 @@
 <rss version="2.0">
     <channel>
         <title>その他のお知らせ（2年生） - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/index.html#%22a961-66177db40725f%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/index.html#%22a94c-661890bfdb44f%22</link>
         <description></description>
-        <lastBuildDate>Mon, 30 Nov 2026 05:41:18 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 02:21:28 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【公共政策学務チームより】GraSPPキャリアセミナー「財務省と国際開発金融機関」（12/18(火)12:20-13:00）のお知らせ]]></title>
+            <link>https://www.pp.u-tokyo.ac.jp/events/2026-11-18-57328/</link>
+            <guid isPermaLink="false">1796050800000+https://www.pp.u-tokyo.ac.jp/events/2026-11-18-57328/</guid>
+            <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[国際機関というと国連を思い浮かべる方も多いかもしれませんが、各国の制度改革・インフラ整備・民間投資促進などを通]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+            <enclosure url="https://www.pp.u-tokyo.ac.jp/wp-content/uploads/2025/04/GraSPP-Career-Talk202506-2.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[【グローバリゼーションオフィスより】「昼休みの英語講演会（オンライン）・国はなぜ文字を変えるのか――ウズベキスタンの事例から考える」12月8日（火）12:15-13:00 のお知らせ]]></title>
             <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002396.html</link>
@@ -790,16 +801,6 @@ https://bit.ly/4owLyyD
 STEAC flyer：
 https://bit.ly/4btNWS6
 ]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【グローバル教育センター駒場支部より】2026A「キャンパスツアーガイド」「学生サポーター」アルバイト募集のお知らせ]]></title>
-            <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002263.html</link>
-            <guid isPermaLink="false">1784559600000+https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002263.html</guid>
-            <pubDate>Mon, 20 Jul 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[グローバル駒場サイトは東京大学 大学院総合文化研究科・教養学部によるグローバルサイトです。駒場キャンパスで学ばれる方、駒場キャンパスから留学したい方、国際交流を希望の方へ向けた情報発信や国際関連リソースを配信しております。]]></description>
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
