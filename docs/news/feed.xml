@@ -2,11 +2,21 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22acaf-6618d4f9903c2%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ac56-6619b5d50da8c%22</link>
         <description></description>
-        <lastBuildDate>Tue, 01 Dec 2026 07:21:06 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 00:11:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【グローバリゼーションオフィスより】12/10（木）17:00-20:00・ドキュメンタリー映画「ロッコク・キッチン」上映会＆トークイベント]]></title>
+            <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002406.html</link>
+            <guid isPermaLink="false">1796137200000+https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002406.html</guid>
+            <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[グローバル駒場サイトは東京大学 大学院総合文化研究科・教養学部によるグローバルサイトです。駒場キャンパスで学ばれる方、駒場キャンパスから留学したい方、国際交流を希望の方へ向けた情報発信や国際関連リソースを配信しております。]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【公共政策学務チームより】GraSPPキャリアセミナー「財務省と国際開発金融機関」（12/18(火)12:20-13:00）のお知らせ]]></title>
             <link>https://www.pp.u-tokyo.ac.jp/events/2026-11-18-57328/</link>
@@ -912,25 +922,6 @@ UTASの「成績・定期試験」→「成績状況確認」画面から確認�
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【本部社会連携企画課より】東京大学創立150周年記念デザインマンホール デザイン募集（10/14(水)～12/7(木)）]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/150th_Anniversary_UTokyoMaenhol.pdf</link>
-            <guid isPermaLink="false">1791990000000+https://www.c.u-tokyo.ac.jp/zenki/news/others/150th_Anniversary_UTokyoMaenhol.pdf</guid>
-            <pubDate>Wed, 14 Oct 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[創立 150 周年記念デザインマンホールのデザインを募集します！
-2027 年、東京大学は創立 150 周年を迎えます。
-この節目を記念し、本郷キャンパス内に「150 周年記念デザインマンホール」を設置します。そこで、マンホール
-を彩るデザインを募集します。
-テーマは「東京大学創立 150 周年」。
-赤門や安田講堂、イチョウ並木などのキャンパスの風景から、東京大学の歴史、教育・研究、未来への思いま
-で。皆さんが思い描く「東大の 150 周年」を、自由な発想で表現してください。
-★応募 Forms：https://forms.cloud.microsoft/r/0dGKGb26aA
-応募できるの…]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <category>PDF</category>
         </item>
     </channel>
 </rss>
