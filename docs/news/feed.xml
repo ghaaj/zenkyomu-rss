@@ -2,9 +2,9 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ac56-6619b5d50da8c%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ac66-6619c02f1519c%22</link>
         <description></description>
-        <lastBuildDate>Wed, 02 Dec 2026 00:11:25 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 00:51:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <item>
@@ -16,6 +16,26 @@
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
+        </item>
+        <item>
+            <title><![CDATA[【進学選択】(重要）前期課程１年生向け 進学選択ガイダンス動画配信及び資料について（12/2再掲）]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/firstyear/2026/1202090000.html</link>
+            <guid isPermaLink="false">1796137200000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/firstyear/2026/1202090000.html</guid>
+            <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[前期課程１年生向けに「進学選択ガイダンス動画」（約38分）の配信を開始しました。以下UTAS周知用掲示板「お知らせ」を確認してください。
+「（再掲）【進学選択】(重要）前期課程１年生向け 進学選択ガイダンス動画配信及び資料について」（掲載日時：11/26）
+
+11月下旬から始まる後期課程のガイダンスを受ける前に視聴し、進学選択制度への理解を深めてください。（聴覚障害等によって動画音声の聞き取りに困難がある場合は、説明原稿（スクリプト）を提供しますので、教務課前期課程チームに相談してください）。
+
+◆対象：前期課程１年生
+
+◆準備するもの：
+
+『履修の手引き』：入学時に冊子を配布済のものです。
+]]></description>
+            <category>進学</category>
+            <category>1年生</category>
+            <category>重要</category>
         </item>
         <item>
             <title><![CDATA[【公共政策学務チームより】GraSPPキャリアセミナー「財務省と国際開発金融機関」（12/18(火)12:20-13:00）のお知らせ]]></title>
@@ -456,26 +476,6 @@ FACULTY OF ENGINEERING
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【進学選択】(重要）前期課程１年生向け 進学選択ガイダンス動画配信及び資料について]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/firstyear/2026/1118152907.html</link>
-            <guid isPermaLink="false">1794927600000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/firstyear/2026/1118152907.html</guid>
-            <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[前期課程１年生向けに「進学選択ガイダンス動画」（約38分）の配信を開始しました。UTAS周知用掲示板「お知らせ」を確認してください。
-11月下旬から始まる後期課程のガイダンスを受ける前に視聴し、進学選択制度への理解を深めてください。（聴覚障害等によって動画音声の聞き取りに困難がある場合は、説明原稿（スクリプト）を提供しますので、教務課前期課程チームに相談してください）。
-
-◆対象：前期課程１年生
-
-◆準備するもの：
-
-『履修の手引き』：入学時に冊子を配布済のものです。
- ※pdf版『履修の手引き』は「UTAS/その他/ダウンロードセンター」からダウンロードできます。
-
-『進学選択ガイダンス資料…]]></description>
-            <category>進学</category>
-            <category>1年生</category>
-            <category>重要</category>
         </item>
         <item>
             <title><![CDATA[【多様性包摂共創センター】＜参加者募集＞「障害の社会モデルから考えるインクルーシブ防災」のご案内]]></title>
