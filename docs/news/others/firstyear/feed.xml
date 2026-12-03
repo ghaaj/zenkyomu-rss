@@ -2,11 +2,28 @@
 <rss version="2.0">
     <channel>
         <title>その他のお知らせ（1年生） - 前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/firstyear/index.html#%22a96c-6619b5e05e294%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/firstyear/index.html#%22a967-661b479229449%22</link>
         <description></description>
-        <lastBuildDate>Wed, 02 Dec 2026 00:11:25 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 06:01:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【工学部より】化学系3学科ランチトークイベント@駒場の開催案内(12/17(木)12:15～12:50)]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1203145500.html</link>
+            <guid isPermaLink="false">1796223600000+https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1203145500.html</guid>
+            <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[2026年12月17日(木)＠駒場キャンパスにて工学部 化学系3学科ランチトークイベントを開催します！
+
+本イベントでは、工学部 化学系３学科 (応用化学科、化学システム工学科、化学生命工学科) の概要や、工学部ならではの化学の魅力についてご紹介します。軽食を配布いたしますので、ランチを食べながら、気楽にご参加下さい。
+
+本イベントで、工学部の化学を少しでも身近に感じてもらえればと思っています。皆様のご参加を、お待ちしています！
+
+応募フォーム↓
+https://docs.google.com/forms/d/e/1FAIpQLSfmqp4ojn-vgVsF3szMWLGBAksVDo2_qt…]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【グローバリゼーションオフィスより】12/10（木）17:00-20:00・ドキュメンタリー映画「ロッコク・キッチン」上映会＆トークイベント]]></title>
             <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002406.html</link>
@@ -780,17 +797,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【情報システム本部より】2026年度Aセメスター「utelecon 相談員」募集のお知らせ（8/17(月)13:00まで）]]></title>
-            <link>https://utelecon.adm.u-tokyo.ac.jp/notice/2026/0724-uss/</link>
-            <guid isPermaLink="false">1784818800000+https://utelecon.adm.u-tokyo.ac.jp/notice/2026/0724-uss/</guid>
-            <pubDate>Thu, 23 Jul 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[目次: 概要; 応募の要件; 応募方法; 問い合わせ先…]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <enclosure url="https://utelecon.adm.u-tokyo.ac.jp/assets/images/ogp.png" length="0" type="image/png"/>
         </item>
     </channel>
 </rss>
