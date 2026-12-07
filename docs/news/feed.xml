@@ -2,11 +2,28 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ad07-661c83c39673e%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ad14-66203a65b7b1d%22</link>
         <description></description>
-        <lastBuildDate>Fri, 04 Dec 2026 05:41:14 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 04:31:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【駒場アカデミック・ライティング・センターより】第2外国語のスピーキング練習してみませんか？（対面／ZOOM）]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1207130707.html</link>
+            <guid isPermaLink="false">1796569200000+https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1207130707.html</guid>
+            <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[駒場アカデミック・ライティング・センターです。
+本センターでは、学生の課題や学習を支援しており、
+その一環として、第二外国語のスピーキング練習支援を行っております。
+2026年Aセメスターは、下記の言語のスピーキング練習を支援しています。
+ご興味のある方は、ぜひお気軽に一度ご利用ください。
+★対応可能な時間枠が追加される週もございますので、お気軽に受付までお声がけください。
+イタリア語...初中級～ネイティブレベルまで対応可／火曜 4限（15:00-15:40, 15:50-16:30） ★ネイティブスピーカーTA！
+韓国朝鮮語...初中級～ネイティブレベルまで対応可／水曜 昼～3限前半（12…]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【先端ビジネスロー国際卓越大学院プログラム事務局より】＜講演会のご案内・要登録＞12/24_先端ビジネスロー講演会「AIと法・セキュリティ」（学内限定）]]></title>
             <link>https://ablp.j.u-tokyo.ac.jp/event.html</link>
@@ -892,16 +909,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
 2026年度Aセメスター法学部定期試験時間表
 https://www.j.u-tokyo.ac.jp/undergraduate/students/exam/]]></description>
             <category>試験</category>
-            <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【 グローバリゼーションオフィスより 】 11/5（木）GS/GSA 「坐禅 ZAZEN」体験・国際交流イベント開催のお知らせ]]></title>
-            <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002363.html</link>
-            <guid isPermaLink="false">1792422000000+https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002363.html</guid>
-            <pubDate>Mon, 19 Oct 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[グローバル駒場サイトは東京大学 大学院総合文化研究科・教養学部によるグローバルサイトです。駒場キャンパスで学ばれる方、駒場キャンパスから留学したい方、国際交流を希望の方へ向けた情報発信や国際関連リソースを配信しております。]]></description>
-            <category>その他</category>
-            <category>1年生</category>
             <category>2年生</category>
         </item>
     </channel>
