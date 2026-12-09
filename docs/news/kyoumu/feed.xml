@@ -2,11 +2,36 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生）教務課からのお知らせ - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b70c-6621b19bd4638%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b628-66229a6e00efb%22</link>
         <description></description>
-        <lastBuildDate>Tue, 08 Dec 2026 08:31:27 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 01:51:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【試験】2026年度Aセメスター（A1・A2ターム）追試験について]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1209110000.html</link>
+            <guid isPermaLink="false">1796742000000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1209110000.html</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[2026年度Aセメスター（A1・A2ターム）追試験に関する情報は、
+以下リンク先のPDFを参照してください。
+※PDF内の学年は2026年度Aセメスター時点での学年です。
+
+◆2026年度Aセメスター（A1・A2ターム）追試験登録等について（12/9）
+
+◆2026年度Aセメスター（A1・A2ターム）追試験実施日程等について
+
+◆追試験（受験資格A・B）受験許可者について
+
+◆追試験の座席表について（２月実施分）
+構造化学 電磁気学 生命科学Ⅱ
+初修外国語 既修外国語（英語一列②）
+
+◆追試験の座席表について（４月実施分）
+線型代数学② 微分積分学②]]></description>
+            <category>試験</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【窓口】（一部修正）2026年12月（年末年始含む）の窓口業務時間]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/officehour_re_202612.pdf</link>
@@ -1063,25 +1088,6 @@ UTASの「成績・定期試験」→「成績（前期課程）」→「成績�
             <category>1年生</category>
             <category>2年生</category>
             <category>PDF</category>
-        </item>
-        <item>
-            <title><![CDATA[【進学選択】2027年度進学選択 第三段階進学内定者発表について]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/daisan_naitei_20260916.pdf</link>
-            <guid isPermaLink="false">1789484400000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/daisan_naitei_20260916.pdf</guid>
-            <pubDate>Tue, 15 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[前期課程２年生 各位
-（第一段階・第二段階内定者を除く）
-[重要]２０２７年度進学選択（２０２６年実施）
-第三段階 進学内定者発表 について
-◆ 第三段階 進学内定者の発表について
-第三段階進学内定者の発表は、９月２５日（金）１０：００より行います。
-UTAS の「志望内容確認」画面から、内定/未内定を確認できます（内定した場合
-は内定先の学科・コースが緑色で表示されます）。
-２０２６年９月１６日 教養学部前期課程]]></description>
-            <category>進学</category>
-            <category>2年生</category>
-            <category>PDF</category>
-            <category>重要</category>
         </item>
     </channel>
 </rss>

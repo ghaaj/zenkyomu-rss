@@ -2,11 +2,36 @@
 <rss version="2.0">
     <channel>
         <title>教務課からのお知らせ（2年生）- 前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/index.html#%22b547-6621b1a64f0d9%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/index.html#%22b460-66229a7853828%22</link>
         <description></description>
-        <lastBuildDate>Tue, 08 Dec 2026 08:31:27 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 01:51:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【試験】2026年度Aセメスター（A1・A2ターム）追試験について]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1209110000.html</link>
+            <guid isPermaLink="false">1796742000000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1209110000.html</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[2026年度Aセメスター（A1・A2ターム）追試験に関する情報は、
+以下リンク先のPDFを参照してください。
+※PDF内の学年は2026年度Aセメスター時点での学年です。
+
+◆2026年度Aセメスター（A1・A2ターム）追試験登録等について（12/9）
+
+◆2026年度Aセメスター（A1・A2ターム）追試験実施日程等について
+
+◆追試験（受験資格A・B）受験許可者について
+
+◆追試験の座席表について（２月実施分）
+構造化学 電磁気学 生命科学Ⅱ
+初修外国語 既修外国語（英語一列②）
+
+◆追試験の座席表について（４月実施分）
+線型代数学② 微分積分学②]]></description>
+            <category>試験</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【窓口】（一部修正）2026年12月（年末年始含む）の窓口業務時間]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/officehour_re_202612.pdf</link>
@@ -1078,31 +1103,6 @@ PEAK合計
             <category>1年生</category>
             <category>2年生</category>
             <category>PDF</category>
-        </item>
-        <item>
-            <title><![CDATA[【重要】2026年度Ａセメスター（A1・A2ターム）履修登録についてのお知らせ]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/2026A_rishuu_flyer.pdf</link>
-            <guid isPermaLink="false">1789311600000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/2026A_rishuu_flyer.pdf</guid>
-            <pubDate>Sun, 13 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[１・2 年生 各位
-２０２6 年 A セメスター（A1・A2 ターム）
-履修登録について
-履修登録について
-前期課程ホームページおよび UTAS 掲示板に「履修登録についてのお知ら
-せ」を掲載しました。各自ダウンロードし、『履修の手引き』を参照した上で、所
-定の期日および時刻までに履修登録に必要な手続きを行ってください。期間
-外の履修登録は受け付けられませんので注意してください。
-＜注意事項＞
-「履修登録についてのお知らせ」は必ず自身の該当する年次のお知らせを参
-照してください。２年生と１年生では履修登録期間が異なるので注意してくだ
-さい。
-※降年生の各種手続は１年生対象のお知らせを参照してください。
-]]></description>
-            <category>履修</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <category>PDF</category>
-            <category>重要</category>
         </item>
     </channel>
 </rss>

@@ -2,11 +2,36 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ad14-6621b18e1c9b7%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ad10-66229a6059d36%22</link>
         <description></description>
-        <lastBuildDate>Tue, 08 Dec 2026 08:31:27 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 01:51:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【試験】2026年度Aセメスター（A1・A2ターム）追試験について]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1209110000.html</link>
+            <guid isPermaLink="false">1796742000000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1209110000.html</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[2026年度Aセメスター（A1・A2ターム）追試験に関する情報は、
+以下リンク先のPDFを参照してください。
+※PDF内の学年は2026年度Aセメスター時点での学年です。
+
+◆2026年度Aセメスター（A1・A2ターム）追試験登録等について（12/9）
+
+◆2026年度Aセメスター（A1・A2ターム）追試験実施日程等について
+
+◆追試験（受験資格A・B）受験許可者について
+
+◆追試験の座席表について（２月実施分）
+構造化学 電磁気学 生命科学Ⅱ
+初修外国語 既修外国語（英語一列②）
+
+◆追試験の座席表について（４月実施分）
+線型代数学② 微分積分学②]]></description>
+            <category>試験</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【駒場アカデミック・ライティング・センターより】第2外国語のスピーキング練習してみませんか？（対面／ZOOM）]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1207130707.html</link>
@@ -888,27 +913,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
 ※キャップ制の上限を超過している場合・同一セメスター内に英語中級(指定クラス型)の履修が重複している場合は登録されません。]]></description>
             <category>履修</category>
             <category>1年生</category>
-            <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【法学部より】2026年度Aセメスター定期試験について]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1020141842.html</link>
-            <guid isPermaLink="false">1792422000000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1020141842.html</guid>
-            <pubDate>Mon, 19 Oct 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[履修登録をしていない者の答案の取扱いについて
-
-法学部における2026年度Aセメスター定期試験は、法学部ウェブサイトに
-掲載の「2026年度Aセメスター法学部定期試験時間表」のとおり実施します。
- なお、本学部においては履修登録をしていない者の答案は採点しないこと
-としています。よって、本学部以外の学生においても履修登録をしていない者
-は定期試験を受験しても採点されません。
-
-2026年10月20日 法 学 部
-
-【法学部ウェブサイト・試験関係】
-2026年度Aセメスター法学部定期試験時間表
-https://www.j.u-tokyo.ac.jp/undergraduate/students/exam/]]></description>
-            <category>試験</category>
             <category>2年生</category>
         </item>
     </channel>
