@@ -2,11 +2,32 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生）教務課からのお知らせ - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b628-66229a6e00efb%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b675-66241390ed728%22</link>
         <description></description>
-        <lastBuildDate>Wed, 09 Dec 2026 01:51:10 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 06:01:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【注意喚起】履修登録の内容をあらためて確認してください！（2026A2ターム）（12/10公開）]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/Caution_2026A2_risyu.pdf</link>
+            <guid isPermaLink="false">1796828400000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/Caution_2026A2_risyu.pdf</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[1 | 2
+2026 年 12 月 10 日
+１・２年生 	各位（PEAK 生除く）
+教養学部等教務課前期課程チーム
+【注意喚起】履修登録の内容をあらためて確認してください！
+（A2 ターム）
+近年、履修登録等の手続きの不備により、	「前期課程修了要件」を満たせずに留年をしてしまう学生が多く見受
+けられます。今一度、『履修の手引き』の「前期課程修了要件」と自身の成績表を参照し、単位取得すべき科目と
+履修科目の確認を行ってください。期限後の提出や登録は一切認められません。また、履修登録・訂正を行った
+後は、PC 版 UTAS の履修登録画面の左下部「履修科目控出力」より履修科目控をプリントアウト…]]></description>
+            <category>履修</category>
+            <category>1年生</category>
+            <category>2年生</category>
+            <category>PDF</category>
+            <category>重要</category>
+        </item>
         <item>
             <title><![CDATA[【試験】2026年度Aセメスター（A1・A2ターム）追試験について]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/1209110000.html</link>
@@ -1068,26 +1089,6 @@ UTASの「成績・定期試験」→「成績（前期課程）」→「成績�
             <category>1年生</category>
             <category>2年生</category>
             <category>重要</category>
-        </item>
-        <item>
-            <title><![CDATA[【2026A】「英語中級・上級」抽選登録、および指定クラス型の履修削除について（初回掲載：9/10、9/17再掲）]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/2026A_eigochukyu-jokyu_chusen.pdf</link>
-            <guid isPermaLink="false">1789570800000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/2026A_eigochukyu-jokyu_chusen.pdf</guid>
-            <pubDate>Wed, 16 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[1 / 2
-初回掲載：2026 年 9 月 10 日
-2026 年度 A セメスター（A1 ターム・A2 ターム）英語中級・上級抽選登録について
-総合科目Ｌ系列「英語中級」および「英語上級」は、抽選対象科目です。履修を希望する場合は、以下の要領
-で抽選登録を行ってください。
-◆【英語中級・上級 抽選登録について】※次ページ「注意事項」も確認すること。
-登録期間：9 月 17 日（木）午前 10：00～9 月 24 日（木）12：00 正午【厳守】
-※登録期間開始までにシラバスを公開予定です。
-登録方法：UTAS トップ画面＞履修＞履修登録（前期課程）＞抽選対象科目希望登録から登録
-抽選結果：1…]]></description>
-            <category>履修</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <category>PDF</category>
         </item>
     </channel>
 </rss>
