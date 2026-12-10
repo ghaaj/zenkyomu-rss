@@ -2,9 +2,9 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生）教務課からのお知らせ - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b675-66241390ed728%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b676-662416a716ba9%22</link>
         <description></description>
-        <lastBuildDate>Thu, 10 Dec 2026 06:01:36 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 06:11:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <item>
@@ -27,6 +27,30 @@
             <category>2年生</category>
             <category>PDF</category>
             <category>重要</category>
+        </item>
+        <item>
+            <title><![CDATA[【試験】2026年度Aセメスター（A1・A2ターム）専門科目試験について（10/8初掲、12/10更新）]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1210090000.html</link>
+            <guid isPermaLink="false">1796828400000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1210090000.html</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[2026年度Aセメスター（A1・A2ターム）持ち出し専門科目試験については、下記をご覧ください。
+なお、未定のものについては決定次第更新しますので、随時最新情報を確認してください。
+
+理学部
+・理学部数学科（Aセメスター中間試験日程表）（10/8掲載）
+・A1ターム科目定期試験（10/29掲載）
+
+工学部
+・A1ターム科目定期試験（10/29掲載）
+・A1A2科目定期試験（12/10更新）
+
+教育学部
+・2026年度 教育学部 修了試験等実施方法一覧（A1）（11/2掲載）
+
+法学部
+・2026 年度２年次法学部専門科目の試験について（12/1掲載）]]></description>
+            <category>試験</category>
+            <category>2年生</category>
         </item>
         <item>
             <title><![CDATA[【試験】2026年度Aセメスター（A1・A2ターム）追試験について]]></title>
@@ -135,28 +159,6 @@ UTASログイン後「成績・定期試験」→「定期試験（前期課程�
             <category>1年生</category>
             <category>2年生</category>
             <category>重要</category>
-        </item>
-        <item>
-            <title><![CDATA[【試験】2026年度Aセメスター（A1・A2ターム）専門科目試験について（10/8初掲、12/1更新）]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1201090000.html</link>
-            <guid isPermaLink="false">1796050800000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1201090000.html</guid>
-            <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[2026年度Aセメスター（A1・A2ターム）持ち出し専門科目試験については、下記をご覧ください。
-なお、未定のものについては決定次第更新しますので、随時最新情報を確認してください。
-
-理学部
-・理学部数学科（Aセメスター中間試験日程表）（10/8掲載）
-・A1ターム科目定期試験（10/29掲載）
-
-工学部
-・A1ターム科目定期試験（10/29掲載）
-・A1A2科目定期試験（11/27掲載）
-・2026 年度２年次法学部専門科目の試験について（12/1掲載）
-
-教育学部
-・2026年度 教育学部 修了試験等実施方法一覧（A1）（11/2掲載）]]></description>
-            <category>試験</category>
-            <category>2年生</category>
         </item>
         <item>
             <title><![CDATA[（再掲）【2026A2】「英語二列Ｓ（FLOW）」各授業科目への割り振りについて（他クラス聴講及び降年生・留年生の履修手続きについて記載あり）（初回掲載：11/9）]]></title>
