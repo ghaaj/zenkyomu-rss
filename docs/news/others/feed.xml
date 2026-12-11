@@ -2,11 +2,21 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生）その他のお知らせ - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/index.html#%22a907-6623fc361cd99%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/index.html#%22a929-6625547b30de7%22</link>
         <description></description>
-        <lastBuildDate>Thu, 10 Dec 2026 04:11:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 05:51:28 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【グローバリゼーションオフィスより】昼休みの英語講演会（オンライン）「政治哲学・グローバル正義・非遵守」 12月17日（木）12:15-13:00 のお知らせ]]></title>
+            <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002402.html</link>
+            <guid isPermaLink="false">1796914800000+https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002402.html</guid>
+            <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[グローバル駒場サイトは東京大学 大学院総合文化研究科・教養学部によるグローバルサイトです。駒場キャンパスで学ばれる方、駒場キャンパスから留学したい方、国際交流を希望の方へ向けた情報発信や国際関連リソースを配信しております。]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[（再掲）【駒場アカデミック・ライティング・センターより】スペイン語、受動文の使いどころ ―〈ser 受け身〉と〈se 受け身〉（ワークショップ）]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1210131028.html</link>
@@ -735,25 +745,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
             <category>1年生</category>
             <category>2年生</category>
             <enclosure url="https://www.c.u-tokyo.ac.jp/zenki/news/others/2026Ahousing.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[【社会連携推進チームより】東京大学公開講座（2026年秋季）「国家と平和」学生枠の受講者募集について]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/2f2c29dbb0e4190a97f5baf1f14c0af76d172d96.pdf</link>
-            <guid isPermaLink="false">1788102000000+https://www.c.u-tokyo.ac.jp/zenki/news/others/2f2c29dbb0e4190a97f5baf1f14c0af76d172d96.pdf</guid>
-            <pubDate>Sun, 30 Aug 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[【イベント案内】東京大学公開講座（2026 年秋季）
-「国家と平和」学生枠の受講者募集について
-第 143 回東京大学公開講座（2026 年度秋季）を、10 月から 12 月にかけて全 3 日程
-で開催します。本公開講座では、本学のさまざまな分野の教員が「国家と平和」をテ
-ーマに講義を行います。所属する学部・研究科の枠を越えて、多様な研究や教育に触
-れ、自身の学びを広げる機会として、ぜひご参加ください。
-本学学部生・大学院生を対象に「学生枠」を設けており、各日先着 100 名まで無料
-で受講いただけます。学生枠での受講を希望される方は、下記の申込フォームよりお
-申し込みください。
-また、第 2…]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
         </item>
     </channel>
 </rss>
