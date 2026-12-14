@@ -2,11 +2,21 @@
 <rss version="2.0">
     <channel>
         <title>その他のお知らせ（2年生） - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/index.html#%22aa31-662554837de50%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/index.html#%22aa36-6628e784e78fe%22</link>
         <description></description>
-        <lastBuildDate>Fri, 11 Dec 2026 05:51:27 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 02:11:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【グローバリゼーションオフィスより】2027年1月6日（木）「茶道」体験・国際交流イベントのお知らせ]]></title>
+            <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002428.html</link>
+            <guid isPermaLink="false">1797174000000+https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002428.html</guid>
+            <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[グローバル駒場サイトは東京大学 大学院総合文化研究科・教養学部によるグローバルサイトです。駒場キャンパスで学ばれる方、駒場キャンパスから留学したい方、国際交流を希望の方へ向けた情報発信や国際関連リソースを配信しております。]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【グローバリゼーションオフィスより】昼休みの英語講演会（オンライン）「政治哲学・グローバル正義・非遵守」 12月17日（木）12:15-13:00 のお知らせ]]></title>
             <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002402.html</link>
@@ -725,26 +735,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
             <category>1年生</category>
             <category>2年生</category>
             <enclosure url="https://storage.googleapis.com/production-os-assets/assets/fcdb9f5c-1ae0-40c1-a8e8-086358978bbc" length="0" type="image//production-os-assets/assets/fcdb9f5c-1ae0-40c1-a8e8-086358978bbc"/>
-        </item>
-        <item>
-            <title><![CDATA[【東大生協住まいセンターより】「駒場住み替え相談会」開催（9/24(木),25(金),28(月)）のご案内]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/0903101035.html</link>
-            <guid isPermaLink="false">1788361200000+https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/0903101035.html</guid>
-            <pubDate>Wed, 02 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[東大生協住まいセンターでは、以下の日程でキャンパス内「住み替え相談会」を開催します。
-駒場・本郷周辺の物件に詳しい東大生協提携の不動産業者が、キャンパス内の会場で皆さんの住まい
-探しをサポートします。キャンパス移動に伴って住み替えを検討中の方や、大学宿舎を3月に退去予定の方は、
-ぜひ情報収集にご利用ください。
-最終日の９月２８日（月）には、英語・中国語他、多言語での対応可能な提携業者５社が
-参加します。留学生の皆さんのご参加を歓迎します。
-※事前予約が必要です。
-↑ クリックして拡大
-＜日時＞：９月24日（木）・9月25日(金)・9月２８日（月）各日11：00～15：00 (受付時間)
-]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <enclosure url="https://www.c.u-tokyo.ac.jp/zenki/news/others/2026Ahousing.png" length="0" type="image/png"/>
         </item>
     </channel>
 </rss>
