@@ -2,11 +2,35 @@
 <rss version="2.0">
     <channel>
         <title>教務課からのお知らせ（2年生）- 前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/index.html#%22b50d-662b6dcbc3db5%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/index.html#%22b51b-662b9fe3f2697%22</link>
         <description></description>
-        <lastBuildDate>Wed, 16 Dec 2026 02:21:22 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 06:01:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【進学選択】進学内定辞退届について（1/13(水)16時50分〆）　]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1216150000.html</link>
+            <guid isPermaLink="false">1797346800000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1216150000.html</guid>
+            <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[『進学選択の手引き』に記載のとおり、進学内定辞退届を次の期間で受け付けます。
+
+【2027年度進学選択】
+ 2027年 1月4日（月）9:00 ～ 13日（水）16:50【締切厳守】
+
+上記期間に次のリンクのフォームから、冒頭に記載されている注意事項を
+熟読したうえで届け出てください。
+
+届出後の取り下げは一切できませんので、熟考のうえ届け出てください。
+
+届は申請されたら、自動的に申請内容を記載したメールアドレス宛に送付します。
+内容に不備があれば、申請日から起算し翌々営業日以内に別途教務課から連絡があります。
+連絡がなければ、進学内定辞退届が受理されたことになります。
+
+【進学辞退届（届出…]]></description>
+            <category>進学</category>
+            <category>2年生</category>
+            <category>重要</category>
+        </item>
         <item>
             <title><![CDATA[【試験】2026年度Aセメスター（A1・A2ターム）専門科目試験について（10/8初掲、12/14更新）]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1214090000.html</link>
@@ -1055,56 +1079,6 @@ https://sites.google.com/g.ecc.u-tokyo.ac.jp/zenzemi2026a
             <category>1年生</category>
             <category>2年生</category>
             <category>PDF</category>
-        </item>
-        <item>
-            <title><![CDATA[【進学選択】2027年度進学選択 第三段階進学定数（確定版）について]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/daisan_teisu_20260915_aXJR6zfBm5lcZ7e.pdf</link>
-            <guid isPermaLink="false">1789398000000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/daisan_teisu_20260915_aXJR6zfBm5lcZ7e.pdf</guid>
-            <pubDate>Mon, 14 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[令和８年９月１５日
-文一 文二・三 理科
---- --- ---
-超域文化科学
-地域文化研究
-理科 総合社会科学
---- 教養学部
-（文系）合計
-Ａ群
-（思想文化） 数理自然科学
-Ｂ群
-（歴史文化_日本史学） 物質基礎科学
-Ｃ群
-（歴史文化_東洋史学） 統合生命科学
-Ｄ群
-（歴史文化_西洋史学） 認知行動科学
-Ｅ群
-（歴史文化_考古学） スポーツ科学
-Ｆ群
-（歴史文化_美術史学）
-Ｇ群
-（言語文化）
-Ａ 群
-科学技術論
-地理・空間
-Ｈ群
-（心理学）
-Ｂ 群
-総合情報学
-広域システム
-Ｉ群
-（社会心理学）
-教養学部
-（理系）合計
-Ｊ群
-（社会学）
-文学部合計
-理科 教養学部
-PEAK合計
-]]></description>
-            <category>進学</category>
-            <category>2年生</category>
-            <category>PDF</category>
-            <category>重要</category>
         </item>
     </channel>
 </rss>

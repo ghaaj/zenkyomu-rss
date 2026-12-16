@@ -2,11 +2,35 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22aca2-662b9162cb7d6%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22aca0-662b9fd1d1cdc%22</link>
         <description></description>
-        <lastBuildDate>Wed, 16 Dec 2026 05:01:40 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 06:01:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【進学選択】進学内定辞退届について（1/13(水)16時50分〆）　]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1216150000.html</link>
+            <guid isPermaLink="false">1797346800000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1216150000.html</guid>
+            <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[『進学選択の手引き』に記載のとおり、進学内定辞退届を次の期間で受け付けます。
+
+【2027年度進学選択】
+ 2027年 1月4日（月）9:00 ～ 13日（水）16:50【締切厳守】
+
+上記期間に次のリンクのフォームから、冒頭に記載されている注意事項を
+熟読したうえで届け出てください。
+
+届出後の取り下げは一切できませんので、熟考のうえ届け出てください。
+
+届は申請されたら、自動的に申請内容を記載したメールアドレス宛に送付します。
+内容に不備があれば、申請日から起算し翌々営業日以内に別途教務課から連絡があります。
+連絡がなければ、進学内定辞退届が受理されたことになります。
+
+【進学辞退届（届出…]]></description>
+            <category>進学</category>
+            <category>2年生</category>
+            <category>重要</category>
+        </item>
         <item>
             <title><![CDATA[【グローバリゼーションオフィスより】2027年1月6日（木）「茶道」体験・国際交流イベントのお知らせ]]></title>
             <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002428.html</link>
@@ -877,17 +901,6 @@ Webドリルを実施し、提出された音声は逐一分析され、可視�
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【海洋アライアンス連携研究機構事務局より】第21回東京大学の海研究シンポジウム「海洋環境変化と水産資源の未来― 観測・研究・地域連携から考える ―」 (2026/11/25)]]></title>
-            <link>https://www.oa.u-tokyo.ac.jp/news/0095/index.html</link>
-            <guid isPermaLink="false">1793026800000+https://www.oa.u-tokyo.ac.jp/news/0095/index.html</guid>
-            <pubDate>Mon, 26 Oct 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[海洋アライアンスからのお知らせです。]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <enclosure url="https://www.oa.u-tokyo.ac.jp/news/0095/img/pic01.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>

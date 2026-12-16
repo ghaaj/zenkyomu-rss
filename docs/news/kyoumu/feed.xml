@@ -2,11 +2,35 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生）教務課からのお知らせ - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b677-662b6dc2433b3%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/index.html#%22b6df-662b9fda44e1b%22</link>
         <description></description>
-        <lastBuildDate>Wed, 16 Dec 2026 02:21:21 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 06:01:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【進学選択】進学内定辞退届について（1/13(水)16時50分〆）　]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1216150000.html</link>
+            <guid isPermaLink="false">1797346800000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1216150000.html</guid>
+            <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[『進学選択の手引き』に記載のとおり、進学内定辞退届を次の期間で受け付けます。
+
+【2027年度進学選択】
+ 2027年 1月4日（月）9:00 ～ 13日（水）16:50【締切厳守】
+
+上記期間に次のリンクのフォームから、冒頭に記載されている注意事項を
+熟読したうえで届け出てください。
+
+届出後の取り下げは一切できませんので、熟考のうえ届け出てください。
+
+届は申請されたら、自動的に申請内容を記載したメールアドレス宛に送付します。
+内容に不備があれば、申請日から起算し翌々営業日以内に別途教務課から連絡があります。
+連絡がなければ、進学内定辞退届が受理されたことになります。
+
+【進学辞退届（届出…]]></description>
+            <category>進学</category>
+            <category>2年生</category>
+            <category>重要</category>
+        </item>
         <item>
             <title><![CDATA[【試験】2026年度Aセメスター（A1・A2ターム）専門科目試験について（10/8初掲、12/14更新）]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1214090000.html</link>
@@ -1074,23 +1098,6 @@ UTASの「成績・定期試験」→「成績（前期課程）」→「成績�
             <category>履修</category>
             <category>2年生</category>
             <category>PDF</category>
-            <category>重要</category>
-        </item>
-        <item>
-            <title><![CDATA[【試験】2026年度Ｓセメスター・S2ターム追試験について（追試験登録）（7/2初回掲載・9/17更新）]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/0917110000.html</link>
-            <guid isPermaLink="false">1789570800000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/all/2026/0917110000.html</guid>
-            <pubDate>Wed, 16 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[（重要・9/9 15:00更新）
-「情報」の受験資格Cの申請について、9月9日（水）11:00 ～ 9月9日（水）15:00の間、対象者が申請できない状態となっていました。ご不便をおかけし大変申し訳ございません。
-9月9日15:00現在では申請可能な状態となっていますので、追試験の申請を希望する場合は、申請期間内に遺漏なく手続きを行ってください。
-
-2026年度Ｓセメスター・S2ターム追試験に関する情報の詳細は、各リンク先のPDFを参照してください。
-いずれの受験資格についても、締め切り後の申請・登録は一切受け付けられません。
-問題が発生した場合は、必ず各登録・申請の期間内に教務課に問い合わせ…]]></description>
-            <category>試験</category>
-            <category>1年生</category>
-            <category>2年生</category>
             <category>重要</category>
         </item>
     </channel>
