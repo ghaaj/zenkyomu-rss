@@ -2,11 +2,35 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ac8d-662e0dc61dbb9%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ac3e-662e301a87e01%22</link>
         <description></description>
-        <lastBuildDate>Fri, 18 Dec 2026 04:31:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 07:01:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【本部学務課より】文部科学省「全国学生調査2026」にご協力ください（1/5（火）まで）]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/2026/1218155209.html</link>
+            <guid isPermaLink="false">1797519600000+https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/2026/1218155209.html</guid>
+            <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[前期課程2年生の皆さんへ
+
+東京大学は文部科学省が実施する「全国学生調査2026」に参加しています。
+「全国学生調査2026」は、学生の皆さん一人一人の大学での学びについて調査するものです。調査結果は各大学へ提供され、在学生の実態や意識、他大学との比較分析を踏まえた教育改善に活用されます。
+ぜひ調査へご協力ください！
+
+【対象者】
+前期課程2年生、後期課程4年生又は6年生（最終学年）
+
+【回答期限】
+2027年1月5日（火）まで
+
+【回答方法】
+・こちらのチラシ（UTokyo Accountでサインイン）から回答フォームにアクセスして回答してください。
+・選択式33問程度です。
+・スマートフォ…]]></description>
+            <category>その他</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【ピアサポートルームより】「ピアサポーター募集!2026年度第4回総括講義（2027/2/16(火)）申込受付中」のお知らせ]]></title>
             <link>https://ut-psr.net/2026/12/16/20270216boshu/</link>
@@ -884,15 +908,6 @@ gakubu.j[at]gs.mail.u-tokyo.ac.jp
 
 [2026.11.02] 【注…]]></description>
             <category>履修</category>
-            <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【ピアサポートルームより】「ぴあサポゆるっとART WORKSHOP 簡単指編み！小さなマフラーを作ろう /  PIASAPO YURUTTO ART WORKSHOP - Let's knit a small scarf with your fingers!」開催のお知らせ]]></title>
-            <link>https://ut-psr.net/2026/10/22/art-workshop-knit/</link>
-            <guid isPermaLink="false">1793286000000+https://ut-psr.net/2026/10/22/art-workshop-knit/</guid>
-            <pubDate>Thu, 29 Oct 2026 15:00:00 GMT</pubDate>
-            <category>その他</category>
-            <category>1年生</category>
             <category>2年生</category>
         </item>
     </channel>

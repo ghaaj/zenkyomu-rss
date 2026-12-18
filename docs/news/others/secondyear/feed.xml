@@ -2,11 +2,35 @@
 <rss version="2.0">
     <channel>
         <title>その他のお知らせ（2年生） - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/index.html#%22aae9-662e0dd5cc5f8%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/index.html#%22aac3-662e302a8c6d3%22</link>
         <description></description>
-        <lastBuildDate>Fri, 18 Dec 2026 04:31:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 07:01:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【本部学務課より】文部科学省「全国学生調査2026」にご協力ください（1/5（火）まで）]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/2026/1218155209.html</link>
+            <guid isPermaLink="false">1797519600000+https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/2026/1218155209.html</guid>
+            <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[前期課程2年生の皆さんへ
+
+東京大学は文部科学省が実施する「全国学生調査2026」に参加しています。
+「全国学生調査2026」は、学生の皆さん一人一人の大学での学びについて調査するものです。調査結果は各大学へ提供され、在学生の実態や意識、他大学との比較分析を踏まえた教育改善に活用されます。
+ぜひ調査へご協力ください！
+
+【対象者】
+前期課程2年生、後期課程4年生又は6年生（最終学年）
+
+【回答期限】
+2027年1月5日（火）まで
+
+【回答方法】
+・こちらのチラシ（UTokyo Accountでサインイン）から回答フォームにアクセスして回答してください。
+・選択式33問程度です。
+・スマートフォ…]]></description>
+            <category>その他</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【ピアサポートルームより】「ピアサポーター募集!2026年度第4回総括講義（2027/2/16(火)）申込受付中」のお知らせ]]></title>
             <link>https://ut-psr.net/2026/12/16/20270216boshu/</link>
@@ -725,16 +749,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
             <category>1年生</category>
             <category>2年生</category>
             <enclosure url="https://park.itc.u-tokyo.ac.jp/suuri-lunchtime/img/2026-2/1014_teacher.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[【グローバリゼーションオフィスより】 10/5 学融合ミニプログラム・グローバルスタディーズ(GS) オンラインガイダンスのお知らせ]]></title>
-            <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002315.html</link>
-            <guid isPermaLink="false">1790521200000+https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002315.html</guid>
-            <pubDate>Sun, 27 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[グローバル駒場サイトは東京大学 大学院総合文化研究科・教養学部によるグローバルサイトです。駒場キャンパスで学ばれる方、駒場キャンパスから留学したい方、国際交流を希望の方へ向けた情報発信や国際関連リソースを配信しております。]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
         </item>
     </channel>
 </rss>
