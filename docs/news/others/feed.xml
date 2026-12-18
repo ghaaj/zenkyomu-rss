@@ -2,11 +2,22 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生）その他のお知らせ - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/index.html#%22a9ca-662deb1bb79c5%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/index.html#%22a9e1-662e0dcda2889%22</link>
         <description></description>
-        <lastBuildDate>Fri, 18 Dec 2026 01:47:53 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 04:31:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【ピアサポートルームより】「ピアサポーター募集!2026年度第4回総括講義（2027/2/16(火)）申込受付中」のお知らせ]]></title>
+            <link>https://ut-psr.net/2026/12/16/20270216boshu/</link>
+            <guid isPermaLink="false">1797519600000+https://ut-psr.net/2026/12/16/20270216boshu/</guid>
+            <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[✨支え合いのキャンパスづくり✨ ピアサポートとは， 仲間である学生同士で手助けを行]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+            <enclosure url="https://ut-psr.net/wp-content/uploads/2026/12/ee2e6585b42c7e17e6eade05be33887a-724x1024.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[【グローバリゼーションオフィスより】2027年1月6日（木）「茶道」体験・国際交流イベントのお知らせ]]></title>
             <link>https://www.globalkomaba.c.u-tokyo.ac.jp/event/nid00002428.html</link>
@@ -724,17 +735,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【相談支援研究開発センターより】＜10/9締切＞スチューデントプロジェクト メンバー募集]]></title>
-            <link>https://cwb.adm.u-tokyo.ac.jp/news/article/UrFTd9uL</link>
-            <guid isPermaLink="false">1789570800000+https://cwb.adm.u-tokyo.ac.jp/news/article/UrFTd9uL</guid>
-            <pubDate>Wed, 16 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[相談支援研究開発センター キャンパスウェルビーイング推進分野の公式サイトです。個人の相談支援にとどまらず、キャンパス全体を一つのコミュニティと捉え、全構成員が心身ともに健康で、生き生きと過ごせる環境づくりと心理的課題の予防に取り組んでいます。]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <enclosure url="https://storage.googleapis.com/production-os-assets/assets/fcdb9f5c-1ae0-40c1-a8e8-086358978bbc" length="0" type="image//production-os-assets/assets/fcdb9f5c-1ae0-40c1-a8e8-086358978bbc"/>
         </item>
     </channel>
 </rss>
