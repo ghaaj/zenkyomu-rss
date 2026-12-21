@@ -2,11 +2,32 @@
 <rss version="2.0">
     <channel>
         <title>その他のお知らせ（2年生） - 前期課程（1・2年生）- 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/index.html#%22aac3-662e302a8c6d3%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/index.html#%22ab59-6631a362bed4e%22</link>
         <description></description>
-        <lastBuildDate>Fri, 18 Dec 2026 07:01:33 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 00:51:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【学生支援課学生支援チームより】北海道東方沖で発生した地震による被災地域ご出身の学生の皆様へ]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/261221_hokkaidotoho_earthquake.pdf</link>
+            <guid isPermaLink="false">1797778800000+https://www.c.u-tokyo.ac.jp/zenki/news/others/261221_hokkaidotoho_earthquake.pdf</guid>
+            <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[2026 年 12 月 21 日
+北海道東方沖で発生した地震による
+被災地域ご出身の学生の皆様へ
+東京大学教養学部等事務部
+令和 8 年 12 月 18 日 21 時 55 分頃、北海道東方沖を震源とする最大震度 5 強の地震が発生しました。
+被災地域ご出身の学生におかれましては、以下により現在の状況についてご連絡いただけますようお願いいた
+します。
+なお、帰省等で被災地域にいる学生の皆様におかれましては、引き続き余震に注意し、各自で安全確保に努め
+るよう併せてお願いいたします。
+○ 安否確認メールへの回答
+【通勤通学先】及び【居住地の都道府県】で大地震等の災害発生時には、UTAS に各自が登…]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+            <category>重要</category>
+        </item>
         <item>
             <title><![CDATA[【本部学務課より】文部科学省「全国学生調査2026」にご協力ください（1/5（火）まで）]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/2026/1218155209.html</link>
@@ -721,34 +742,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
             <category>1年生</category>
             <category>2年生</category>
             <enclosure url="https://www.tokyoforum.tc.u-tokyo.ac.jp/content/000007812.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[【数理科学研究科より】2026数理ランチタイム〜私と数学〜(10/14(水),10/19(月),11/11(水)）のお知らせ]]></title>
-            <link>https://park.itc.u-tokyo.ac.jp/suuri-lunchtime/</link>
-            <guid isPermaLink="false">1790521200000+https://park.itc.u-tokyo.ac.jp/suuri-lunchtime/</guid>
-            <pubDate>Sun, 27 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[数理ランチタイムの目指すもの
-            
-                数学は客観的で厳密な理論体系ですが、
-数学を研究し、
-新しい数学を生み出しているのは、
-非常に多様な人々です。
-
-                近年では、複数の研究者による共同研究や
-様々な分野との
-学際的な研究も急速に増えており、
-
-                私たちの文化や社会、自然科学の発展は、
-数学の発展とも密接につながっています。
-
-                「数理ランチタイム」では、東京大学教養学部の１、２年生を対象に、
-数学に対する考え方や数学との出会いなど、
-
-         …]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <enclosure url="https://park.itc.u-tokyo.ac.jp/suuri-lunchtime/img/2026-2/1014_teacher.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>

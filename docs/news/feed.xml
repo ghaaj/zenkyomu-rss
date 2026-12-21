@@ -2,11 +2,32 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ac3e-662e301a87e01%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22acdf-6631a3538a3d3%22</link>
         <description></description>
-        <lastBuildDate>Fri, 18 Dec 2026 07:01:33 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 00:51:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【学生支援課学生支援チームより】北海道東方沖で発生した地震による被災地域ご出身の学生の皆様へ]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/261221_hokkaidotoho_earthquake.pdf</link>
+            <guid isPermaLink="false">1797778800000+https://www.c.u-tokyo.ac.jp/zenki/news/others/261221_hokkaidotoho_earthquake.pdf</guid>
+            <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[2026 年 12 月 21 日
+北海道東方沖で発生した地震による
+被災地域ご出身の学生の皆様へ
+東京大学教養学部等事務部
+令和 8 年 12 月 18 日 21 時 55 分頃、北海道東方沖を震源とする最大震度 5 強の地震が発生しました。
+被災地域ご出身の学生におかれましては、以下により現在の状況についてご連絡いただけますようお願いいた
+します。
+なお、帰省等で被災地域にいる学生の皆様におかれましては、引き続き余震に注意し、各自で安全確保に努め
+るよう併せてお願いいたします。
+○ 安否確認メールへの回答
+【通勤通学先】及び【居住地の都道府県】で大地震等の災害発生時には、UTAS に各自が登…]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+            <category>重要</category>
+        </item>
         <item>
             <title><![CDATA[【本部学務課より】文部科学省「全国学生調査2026」にご協力ください（1/5（火）まで）]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/secondyear/2026/1218155209.html</link>
@@ -880,35 +901,6 @@ gakubu.j[at]gs.mail.u-tokyo.ac.jp
             <category>進学</category>
             <category>2年生</category>
             <category>PDF</category>
-        </item>
-        <item>
-            <title><![CDATA[2年次専門科目について（文学部一部修正）（初回掲載：9/25）]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1102115328.html</link>
-            <guid isPermaLink="false">1793545200000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/secondyear/2026/1102115328.html</guid>
-            <pubDate>Sun, 01 Nov 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[●各学部から情報提供があったものについて、随時更新します。
-不明な点がある場合は、各学部教務（担当）係へご確認ください。
-
-●専門科目の授業時間は開講学部により異なる場合があります。自身の履修する授業については個別のシラバスを確認し、学部・学科・担当教員の案内に従ってください。
-
-理学部
-
-[2026.10.20] 2026年度第2学年専門科目補習スケジュール 
-
-工学部
-
-計数工学科
-[2026.09.30] 2026Aセメスター_2年次専門科目開講日一覧 
-
-物理工学科
-
-[2026.09.25] 2026年度2年次専門科目「数学」開講のお知らせ
-
-文学部
-
-[2026.11.02] 【注…]]></description>
-            <category>履修</category>
-            <category>2年生</category>
         </item>
     </channel>
 </rss>
