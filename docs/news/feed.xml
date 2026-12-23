@@ -2,11 +2,33 @@
 <rss version="2.0">
     <channel>
         <title>前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22acdf-6631dbb937003%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/index.html#%22ac84-66342d91cbe04%22</link>
         <description></description>
-        <lastBuildDate>Mon, 21 Dec 2026 05:01:37 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 01:21:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【グローバリゼーションオフィスより】留学とキャリア 1月9日（土）]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1223095908.html</link>
+            <guid isPermaLink="false">1797951600000+https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1223095908.html</guid>
+            <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[グローバリゼーションオフィスの学生留学アドバイザー制度は10年目を迎え、現在、約80名のOB/OGが様々な業界で活躍しています。
+今回のイベントでは元学生留学アドバイザーをお招きし、留学経験やアドバイザーとして培ったスキルが現在の仕事にどのように役立っているのかを座談会形式でお話いただきます。
+
+日時：1月9日（土）15:00〜17:00
+場所：駒場国際教育研究棟314
+対象：学内向け
+事前申込：必須。申し込みは以下のサイトから。参加申し込み締め切りは1月8日（金）です。
+https://forms.gle/1gsQdLmpgQcRKTqH6
+参加費：無料
+言語：日本語
+
+イベント情報のURL：（日）
+]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【学生支援課学生支援チームより】北海道東方沖で発生した地震による被災地域ご出身の学生の皆様へ]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/261221_hokkaidotoho_earthquake.pdf</link>
@@ -883,24 +905,6 @@ Microsoft Stream（上記の対象者のみに限定します）
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【法学部より】学生証用写真データ未提出の方へ　]]></title>
-            <link>https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/facultyoflaw_info_20261102.pdf</link>
-            <guid isPermaLink="false">1793545200000+https://www.c.u-tokyo.ac.jp/zenki/news/kyoumu/facultyoflaw_info_20261102.pdf</guid>
-            <pubDate>Sun, 01 Nov 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[学生証用顔写真データの提出について
-１０月５日付で周知された別紙掲示のとおり、学生証用顔写真デ
-ータの提出が締め切られました。未提出の方は、至急、法学部学
-部チームまでご連絡ください。
-【問い合わせ先】
-法学部学部チーム
-gakubu.j[at]gs.mail.u-tokyo.ac.jp
-（[at]は@に変換してメールを送ること）
-2026 年 11 月 2 日 法 学 部]]></description>
-            <category>進学</category>
-            <category>2年生</category>
-            <category>PDF</category>
         </item>
     </channel>
 </rss>

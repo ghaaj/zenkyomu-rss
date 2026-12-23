@@ -2,11 +2,33 @@
 <rss version="2.0">
     <channel>
         <title>その他のお知らせ（1年生） - 前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/firstyear/index.html#%22ab25-6631a35ecc15f%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/firstyear/index.html#%22ab17-66342d9cf9359%22</link>
         <description></description>
-        <lastBuildDate>Mon, 21 Dec 2026 00:51:14 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 01:21:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【グローバリゼーションオフィスより】留学とキャリア 1月9日（土）]]></title>
+            <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1223095908.html</link>
+            <guid isPermaLink="false">1797951600000+https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1223095908.html</guid>
+            <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[グローバリゼーションオフィスの学生留学アドバイザー制度は10年目を迎え、現在、約80名のOB/OGが様々な業界で活躍しています。
+今回のイベントでは元学生留学アドバイザーをお招きし、留学経験やアドバイザーとして培ったスキルが現在の仕事にどのように役立っているのかを座談会形式でお話いただきます。
+
+日時：1月9日（土）15:00〜17:00
+場所：駒場国際教育研究棟314
+対象：学内向け
+事前申込：必須。申し込みは以下のサイトから。参加申し込み締め切りは1月8日（金）です。
+https://forms.gle/1gsQdLmpgQcRKTqH6
+参加費：無料
+言語：日本語
+
+イベント情報のURL：（日）
+]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【学生支援課学生支援チームより】北海道東方沖で発生した地震による被災地域ご出身の学生の皆様へ]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/261221_hokkaidotoho_earthquake.pdf</link>
@@ -718,34 +740,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
             <category>1年生</category>
             <category>2年生</category>
             <enclosure url="https://www.tokyoforum.tc.u-tokyo.ac.jp/content/000007812.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[【数理科学研究科より】2026数理ランチタイム〜私と数学〜(10/14(水),10/19(月),11/11(水)）のお知らせ]]></title>
-            <link>https://park.itc.u-tokyo.ac.jp/suuri-lunchtime/</link>
-            <guid isPermaLink="false">1790521200000+https://park.itc.u-tokyo.ac.jp/suuri-lunchtime/</guid>
-            <pubDate>Sun, 27 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[数理ランチタイムの目指すもの
-            
-                数学は客観的で厳密な理論体系ですが、
-数学を研究し、
-新しい数学を生み出しているのは、
-非常に多様な人々です。
-
-                近年では、複数の研究者による共同研究や
-様々な分野との
-学際的な研究も急速に増えており、
-
-                私たちの文化や社会、自然科学の発展は、
-数学の発展とも密接につながっています。
-
-                「数理ランチタイム」では、東京大学教養学部の１、２年生を対象に、
-数学に対する考え方や数学との出会いなど、
-
-         …]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <enclosure url="https://park.itc.u-tokyo.ac.jp/suuri-lunchtime/img/2026-2/1014_teacher.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
