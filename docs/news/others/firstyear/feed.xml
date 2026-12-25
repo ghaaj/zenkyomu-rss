@@ -2,11 +2,32 @@
 <rss version="2.0">
     <channel>
         <title>その他のお知らせ（1年生） - 前期課程（1・2年生） - 東京大学 大学院総合文化研究科・教養学部</title>
-        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/firstyear/index.html#%22ab17-66342d9cf9359%22</link>
+        <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/firstyear/index.html#%22ab82-6636a853d787c%22</link>
         <description></description>
-        <lastBuildDate>Wed, 23 Dec 2026 01:21:11 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 00:41:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[【法・政治デザインセンターより】＜講演会のご案内＞2/22(月)第2回研究案内講演会／行岡睦彦教授（商法）「実務家になりたい。でも研究者も気になる。そんなあなたへ」]]></title>
+            <link>https://www.ilpd.j.u-tokyo.ac.jp/data/2026_2nd_Research_Seminar_Prof.Yukioka.pdf</link>
+            <guid isPermaLink="false">1798124400000+https://www.ilpd.j.u-tokyo.ac.jp/data/2026_2nd_Research_Seminar_Prof.Yukioka.pdf</guid>
+            <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[毎年、法学政治学研究科では法学の研究という営みのおもしろさ、
+醍醐味を、様々な専門の研究者にご講演いただく 「研究案内講演会」
+を開催しております。
+２０２６年度第２回講演会として、商法の行岡睦彦先生にお話をいただ
+きます。法学研究に関心のある学生の皆さんは、ぜひご参加ください。
+記
+演題 : 「実務家になりたい。でも研究者も気になる。
+そんなあなたへ」
+日時 : ２０２７年２月２２日（月）
+午前１０時３０分～午後１２時
+場所 : 東京大学本郷キャンパス
+総合教育棟（ガラス棟） １０１番教室]]></description>
+            <category>その他</category>
+            <category>1年生</category>
+            <category>2年生</category>
+        </item>
         <item>
             <title><![CDATA[【グローバリゼーションオフィスより】留学とキャリア 1月9日（土）]]></title>
             <link>https://www.c.u-tokyo.ac.jp/zenki/news/others/all/2026/1223095908.html</link>
@@ -729,17 +750,6 @@ https://www.c.u-tokyo.ac.jp/info/news/e…]]></description>
             <category>その他</category>
             <category>1年生</category>
             <category>2年生</category>
-        </item>
-        <item>
-            <title><![CDATA[【本部国際戦略課国際戦略チーム・東京フォーラム事務局より】東京フォーラム（11/20(金)～11/21(土)）のお知らせ]]></title>
-            <link>https://www.tokyoforum.tc.u-tokyo.ac.jp/ja/index.html</link>
-            <guid isPermaLink="false">1790607600000+https://www.tokyoforum.tc.u-tokyo.ac.jp/ja/index.html</guid>
-            <pubDate>Mon, 28 Sep 2026 15:00:00 GMT</pubDate>
-            <description><![CDATA[「東京フォーラム2026」を2026年11月20日(金)・11月21日(土)に開催することが決定しました。 第8回目となる今年のテーマは、「資本主義を問い直す：多様性・矛盾・そして未来へ」です。 このテーマのもと、2日間にわたって世界各国からの登壇者と議論を深めます。]]></description>
-            <category>その他</category>
-            <category>1年生</category>
-            <category>2年生</category>
-            <enclosure url="https://www.tokyoforum.tc.u-tokyo.ac.jp/content/000007812.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
